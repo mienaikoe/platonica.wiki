@@ -20,7 +20,7 @@ Deadline: Mon April 17
 
 
 
-## Week 3 (by April 16): Bugs & prettify
+## Week 3 (by April 16): Bugs & prettify, music?
 
 ### Goal:
 
