@@ -1,27 +1,33 @@
 Deadline: Mon April 17
 
-# Milestones
+# Week 1 (by April 2): Work out mechanics & build game engine
 
-## Week 1 (by April 2): Work out mechanics & build game engine
-
-### Goal: Playable single depth tetrahedron maze
+## Goal: Playable single depth tetrahedron maze
 
 > Stretch: multi-depth tetra maze
 
-### Testing:
+## Testing:
 
+### Hypothesis
 
+### Findings
 
-## Week 2 (by April 9): Design & build levels; atmospheric design
+# Week 2 (by April 9): Design & build levels; atmospheric design
 
-### Goal:
+## Goal:
 
-### Testing:
+## Testing:
 
+### Hypothesis
 
+### Findings
 
-## Week 3 (by April 16): Bugs & prettify, music?
+# Week 3 (by April 16): Bugs & prettify, music?
 
-### Goal:
+## Goal:
 
-### Testing:
+## Testing:
+
+### Hypothesis
+
+### Findings
