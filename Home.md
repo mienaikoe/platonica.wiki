@@ -5,4 +5,4 @@
 
 [wireframe cube](https://www.youtube.com/watch?v=fRod1T9Qwig)
 
-[back to basic explanation=(https://www.petercollingridge.co.uk/tutorials/3d/pygame/)
+[back to basic explanation](https://www.petercollingridge.co.uk/tutorials/3d/pygame/)
